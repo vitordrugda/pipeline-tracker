@@ -746,11 +746,11 @@
     <div class="brand-text">
       <div class="brand-name">Ui<span>Path</span></div>
       <div class="brand-sub">LATAM · New Logos Pipeline Tracker</div>
-      <div class="brand-mantra">OUR INDIVIDUAL MANTRA = Generate at least 2 opportunities per week</div>
+      <div class="brand-mantra">OUR INDIVIDUAL MANTRA = SELF-CREATE at least 2 opportunities per week</div>
     </div>
   </div>
   <div class="header-right">
-    <div class="fy-tag">FY27 Q2</div>
+    <div class="fy-tag">FY27 Q4</div>
     <div class="week-badge">Week <strong id="current-week-display">W5</strong></div>
   </div>
 </header>
@@ -824,15 +824,15 @@
       <span class="wow-legend-title">Legend:</span>
       <div class="wow-legend-item">
         <span class="goal-badge goal-hit">✓</span>
-        Goal reached (≥ 2 opportunities)
+        Goal reached (≥ 2 Self-Created opp.)
       </div>
       <div class="wow-legend-item">
         <span class="goal-badge goal-miss">✗</span>
-        Below goal (&lt; 2 opportunities)
+        Below goal (&lt; 2 Self-Created opp.)
       </div>
       <div class="wow-legend-item" style="margin-left:auto">
         <span style="display:inline-block;width:24px;border-top:1.5px dashed rgba(250,70,22,0.6)"></span>
-        &nbsp;Linha de meta (2 opps)
+        &nbsp;Self-Created goal line (2 opp.)
       </div>
     </div>
     <div class="wow-grid" id="wow-grid"></div>
@@ -866,7 +866,7 @@
 </main>
 
 <footer>
-  UiPath LATAM &nbsp;·&nbsp; <strong>New Logos Pipeline Tracker</strong> &nbsp;·&nbsp; FY27 Q2 &nbsp;·&nbsp; Data updated weekly &nbsp;·&nbsp; Last updated: 2026-12-07 13:18
+  UiPath LATAM &nbsp;·&nbsp; <strong>New Logos Pipeline Tracker</strong> &nbsp;·&nbsp; FY27 Q4 &nbsp;·&nbsp; Data updated weekly
 </footer>
 
 <script>
@@ -876,35 +876,32 @@
 const AVATARS = ['av-1','av-2','av-3','av-4','av-5'];
 const AVATAR_COLORS = ['#FA4616','#fbbf24','#94a3b8','#3b82f6','#22c55e'];
 
-// ===STATE_START===
 const state = {
   weekly: [
-    { rank:1, name:'Karen Szuster', scLW:1, scQTD:4, drLW:4, drQTD:11, bdrLW:0, bdrQTD:0, totalLW:5, iARR:229836, q1:8.8, q2:3.4 },
-    { rank:2, name:'Carlos Espejo', scLW:1, scQTD:5, drLW:0, drQTD:2, bdrLW:0, bdrQTD:0, totalLW:1, iARR:47868, q1:3.6, q2:5.3 },
-    { rank:3, name:'Percy Moreno', scLW:1, scQTD:3, drLW:0, drQTD:0, bdrLW:0, bdrQTD:0, totalLW:1, iARR:55846, q1:2.2, q2:3.1 },
-    { rank:4, name:'Belmer Corrales', scLW:0, scQTD:2, drLW:1, drQTD:1, bdrLW:0, bdrQTD:0, totalLW:1, iARR:30000, q1:4.3, q2:0.3 },
-    { rank:5, name:'Mexico - TBH', scLW:0, scQTD:0, drLW:0, drQTD:1, bdrLW:0, bdrQTD:0, totalLW:0, iARR:0, q1:6.2, q2:2.4 },
+    { rank:1, name:'Karen Szuster',    scLW:0, scQTD:1, drLW:2, drQTD:7, bdrLW:0, bdrQTD:7, totalLW:2, iARR:114800, q1:8.0,  q2:6.5  },
+    { rank:2, name:'Astolfo Garza',    scLW:1, scQTD:2, drLW:0, drQTD:4, bdrLW:0, bdrQTD:4, totalLW:1, iARR:0,      q1:2.3,  q2:11.6 },
+    { rank:3, name:'Belmer Corrales',  scLW:0, scQTD:0, drLW:0, drQTD:4, bdrLW:0, bdrQTD:1, totalLW:0, iARR:0,      q1:2.9,  q2:1.7  },
+    { rank:4, name:'Percy Moreno',     scLW:0, scQTD:2, drLW:0, drQTD:1, bdrLW:0, bdrQTD:2, totalLW:0, iARR:0,      q1:4.1,  q2:1.9  },
+    { rank:5, name:'Carlos Espejo',    scLW:0, scQTD:1, drLW:0, drQTD:2, bdrLW:0, bdrQTD:1, totalLW:0, iARR:0,      q1:1.7,  q2:1.5  },
   ],
   wow: [
-    { name:'Karen Szuster', qtd:15, weeks:[6,1,0,3,5,null,null,null,null,null,null,null,null] },
-    { name:'Carlos Espejo', qtd:5, weeks:[1,0,0,3,1,null,null,null,null,null,null,null,null] },
-    { name:'Belmer Corrales', qtd:3, weeks:[0,2,0,0,1,null,null,null,null,null,null,null,null] },
-    { name:'Percy Moreno', qtd:3, weeks:[0,0,2,0,1,null,null,null,null,null,null,null,null] },
-    { name:'Mexico - TBH', qtd:1, weeks:[1,0,0,0,0,null,null,null,null,null,null,null,null] },
+    { name:'Karen Szuster',   qtd:15, weeks:[3,5,3,2,2,null,null,null,null,null,null,null,null], scWeeks:[0,0,0,0,0,null,null,null,null,null,null,null,null] },
+    { name:'Astolfo Garza',   qtd:10, weeks:[2,2,2,3,1,null,null,null,null,null,null,null,null], scWeeks:[1,1,1,2,1,null,null,null,null,null,null,null,null] },
+    { name:'Belmer Corrales', qtd:5,  weeks:[1,2,0,2,0,null,null,null,null,null,null,null,null], scWeeks:[0,0,0,0,0,null,null,null,null,null,null,null,null] },
+    { name:'Carlos Espejo',   qtd:4,  weeks:[0,1,2,1,0,null,null,null,null,null,null,null,null], scWeeks:[0,0,1,0,0,null,null,null,null,null,null,null,null] },
+    { name:'Percy Moreno',    qtd:4,  weeks:[2,1,0,1,0,null,null,null,null,null,null,null,null], scWeeks:[1,1,0,1,0,null,null,null,null,null,null,null,null] },
   ],
   ranking: [
-    { name:'Karen Szuster', goal:47, nb:2, nb30:2, myd:2, mix:1 },
-    { name:'Mexico - TBH', goal:32, nb:2, nb30:2, myd:2, mix:46 },
-    { name:'Belmer Corrales', goal:26, nb:2, nb30:2, myd:1, mix:1 },
-    { name:'Percy Moreno', goal:11, nb:1, nb30:1, myd:0, mix:0 },
-    { name:'Carlos Espejo', goal:0, nb:0, nb30:0, myd:0, mix:0 },
+    { name:'Karen Szuster',   goal:0, nb:0, nb30:0, myd:0, mix:0 },
+    { name:'Percy Moreno',    goal:0, nb:0, nb30:0, myd:0, mix:0 },
+    { name:'Astolfo Garza',   goal:0, nb:0, nb30:0, myd:0, mix:0 },
+    { name:'Belmer Corrales', goal:0, nb:0, nb30:0, myd:0, mix:0 },
+    { name:'Carlos Espejo',   goal:0, nb:0, nb30:0, myd:0, mix:0 },
   ]
 };
 
 const WEEKS = ['W1','W2','W3','W4','W5','W6','W7','W8','W9','W10','W11','W12','W13'];
 const currentWeekIdx = 4; // W5 = index 4
-// ===STATE_END===
-// ===STATE_END===
 
 // ══════════════════════════════════════════
 //  HELPERS
@@ -1049,7 +1046,11 @@ function renderWoW() {
     const avClass = AVATARS[ri];
     // Count weeks hitting goal
     const activeWeeks = rep.weeks.filter((v,i) => i <= currentWeekIdx && v !== null);
-    const hitCount = activeWeeks.filter(v => v >= GOAL).length;
+    // hitCount based on Self-Created weeks if available
+    const activeScWeeks = rep.scWeeks
+      ? rep.scWeeks.filter((v,i) => i <= currentWeekIdx && v !== null)
+      : activeWeeks;
+    const hitCount = activeScWeeks.filter(v => v >= GOAL).length;
 
     const card = document.createElement('div');
     card.className = 'rep-card';
@@ -1081,7 +1082,7 @@ function renderWoW() {
     const goalLine = document.createElement('div');
     goalLine.className = 'wow-goal-ref';
     goalLine.style.bottom = (goalLineBottom + 22) + 'px'; // 22px = label height below
-    goalLine.title = 'Goal: 2 opportunities';
+    goalLine.title = 'Goal: 2 Self-Created opportunities';
     barsDiv.appendChild(goalLine);
 
     rep.weeks.forEach((val, wi) => {
@@ -1090,8 +1091,11 @@ function renderWoW() {
       wrap.style.position = 'relative';
       const isActive = wi <= currentWeekIdx;
       const hasValue = val !== null && isActive;
-      const hitGoal = hasValue && val >= GOAL;
-      const missGoal = hasValue && val < GOAL;
+      // Use scWeeks (Self-Created) for goal check if available, else fall back to total
+      const scVal = rep.scWeeks ? rep.scWeeks[wi] : null;
+      const goalVal = (scVal !== null && scVal !== undefined) ? scVal : val;
+      const hitGoal = hasValue && goalVal >= GOAL;
+      const missGoal = hasValue && goalVal < GOAL;
       const barHeight = hasValue ? Math.max((val / maxVal) * BAR_AREA, val > 0 ? 6 : 3) : 3;
 
       let barColor;
@@ -1107,15 +1111,16 @@ function renderWoW() {
       let badgeHTML = '';
       if (hasValue) {
         badgeHTML = hitGoal
-          ? `<span class="goal-badge goal-hit" title="Goal reached!">✓</span>`
-          : `<span class="goal-badge goal-miss" title="Below goal">✗</span>`;
+          ? `<span class="goal-badge goal-hit" title="Goal: ≥ 2 Self-Created opp. ✓">✓</span>`
+          : `<span class="goal-badge goal-miss" title="Below goal: &lt; 2 Self-Created opp.">✗</span>`;
       } else {
         badgeHTML = `<span style="display:inline-block;width:20px;height:20px;margin-bottom:2px"></span>`;
       }
 
       wrap.innerHTML = `
         ${badgeHTML}
-        <div class="wow-bar-val" style="color:${hasValue ? 'var(--text)' : 'var(--muted)'}">${val !== null && isActive ? val : ''}</div>
+        <div class="wow-bar-val" style="color:${hasValue ? 'var(--text)' : 'var(--muted)'}" title="${hasValue && scVal !== null ? 'Total: '+val+' | SC: '+scVal : ''}">${val !== null && isActive ? val : ''}</div>
+        ${hasValue && scVal !== null && scVal !== val ? `<div style="font-size:9px;color:var(--muted);text-align:center;margin-bottom:1px">SC:${scVal}</div>` : ''}
         <div class="wow-bar" style="height:${barHeight}px;background:${barColor};${hitGoal && isActive ? 'box-shadow:0 0 8px rgba(34,197,94,0.4)' : ''}"></div>
         <div class="wow-bar-label" style="color:${wi===currentWeekIdx?'var(--red)':'var(--muted)'}">${WEEKS[wi]}</div>
       `;
