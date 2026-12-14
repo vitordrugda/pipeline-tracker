@@ -751,7 +751,7 @@
   </div>
   <div class="header-right">
     <div class="fy-tag">FY27 Q4</div>
-    <div class="week-badge">Week <strong id="current-week-display">W5</strong></div>
+    <div class="week-badge">Week <strong id="current-week-display">W6</strong></div>
   </div>
 </header>
 
@@ -879,18 +879,18 @@ const AVATAR_COLORS = ['#FA4616','#fbbf24','#94a3b8','#3b82f6','#22c55e'];
 // ===STATE_START===
 const state = {
   weekly: [
-    { rank:1, name:'Karen Szuster',   scLW:1, scQTD:4, drLW:4, drQTD:11, bdrLW:0, bdrQTD:0, totalLW:5, iARR:229836, q1:8.8, q2:3.4 },
-    { rank:2, name:'Carlos Espejo',   scLW:1, scQTD:5, drLW:0, drQTD:2,  bdrLW:0, bdrQTD:0, totalLW:1, iARR:47868,  q1:3.6, q2:5.3 },
-    { rank:3, name:'Percy Moreno',    scLW:1, scQTD:3, drLW:0, drQTD:0,  bdrLW:0, bdrQTD:0, totalLW:1, iARR:55846,  q1:2.2, q2:3.1 },
-    { rank:4, name:'Belmer Corrales', scLW:0, scQTD:2, drLW:1, drQTD:1,  bdrLW:0, bdrQTD:0, totalLW:1, iARR:30000,  q1:4.3, q2:0.3 },
-    { rank:5, name:'Mexico - TBH',    scLW:0, scQTD:0, drLW:0, drQTD:1,  bdrLW:0, bdrQTD:0, totalLW:0, iARR:0,      q1:6.2, q2:2.4 },
+    { rank:1, name:'Carlos Espejo',   scLW:2, scQTD:5, drLW:0, drQTD:2,  bdrLW:0, bdrQTD:0, totalLW:2, iARR:47868,  q1:3.6, q2:5.3 },
+    { rank:2, name:'Belmer Corrales', scLW:1, scQTD:3, drLW:0, drQTD:0,  bdrLW:0, bdrQTD:0, totalLW:1, iARR:30000,  q1:4.3, q2:0.3 },
+    { rank:3, name:'Percy Moreno',    scLW:0, scQTD:3, drLW:0, drQTD:0,  bdrLW:0, bdrQTD:0, totalLW:1, iARR:55846,  q1:2.2, q2:3.1 },
+    { rank:4, name:'Karen Szuster',   scLW:0, scQTD:4, drLW:0, drQTD:11, bdrLW:0, bdrQTD:0, totalLW:0, iARR:229836, q1:8.8, q2:3.4 },
+    { rank:5, name:'Mexico - TBH',    scLW:0, scQTD:0, drLW:0, drQTD:0,  bdrLW:0, bdrQTD:0, totalLW:0, iARR:0,      q1:6.2, q2:2.4 },
   ],
   wow: [
-    { name:'Karen Szuster',   qtd:15, weeks:[6,1,0,3,5,null,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,1,null,null,null,null,null,null,null,null] },
-    { name:'Carlos Espejo',   qtd:5,  weeks:[1,0,0,3,1,null,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,1,null,null,null,null,null,null,null,null] },
-    { name:'Belmer Corrales', qtd:3,  weeks:[0,2,0,0,1,null,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,0,null,null,null,null,null,null,null,null] },
-    { name:'Percy Moreno',    qtd:3,  weeks:[0,0,2,0,1,null,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,1,null,null,null,null,null,null,null,null] },
-    { name:'Mexico - TBH',    qtd:1,  weeks:[1,0,0,0,0,null,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,0,null,null,null,null,null,null,null,null] },
+    { name:'Karen Szuster',   qtd:15, weeks:[6,1,0,3,5,0,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,1,0,null,null,null,null,null,null,null] },
+    { name:'Carlos Espejo',   qtd:7,  weeks:[1,0,0,3,1,2,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,1,2,null,null,null,null,null,null,null] },
+    { name:'Belmer Corrales', qtd:7,  weeks:[0,2,0,1,2,2,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,0,1,null,null,null,null,null,null,null] },
+    { name:'Percy Moreno',    qtd:5,  weeks:[0,0,2,0,2,1,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,1,0,null,null,null,null,null,null,null] },
+    { name:'Mexico - TBH',    qtd:1,  weeks:[1,0,0,0,0,0,null,null,null,null,null,null,null], scWeeks:[null,null,null,null,0,0,null,null,null,null,null,null,null] },
   ],
   ranking: [
     { name:'Karen Szuster',   goal:47, nb:2, nb30:2, myd:2, mix:1  },
@@ -902,7 +902,7 @@ const state = {
 };
 
 const WEEKS = ['W1','W2','W3','W4','W5','W6','W7','W8','W9','W10','W11','W12','W13'];
-const currentWeekIdx = 4; // W5 = index 4
+const currentWeekIdx = 5; // W6 = index 5
 // ===STATE_END===
 
 // ══════════════════════════════════════════
